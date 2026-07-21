@@ -1,0 +1,44 @@
+@startuml
+<style>
+sequenceDiagram {
+  participant {
+    HorizontalAlignment center
+    Margin 0 80
+  }
+}
+</style>
+
+note over Alice 
+generate huge 
+prime numbers 
+<b>g</b> and <b>n
+end note
+Alice->Bob : g and n
+note over Alice 
+generate random number 
+less than <b> n - 1 </b>
+denoted by <b>x</b>
+end note
+
+note over Bob 
+Generate random munber
+less than <b> n - 1 </b>
+denoted by <b>y</b>
+end note
+
+Alice -> Bob : <b> k<sub>1</sub> = (g<sup>x</sup>mod n)</b>
+Bob -> Alice : <b> k<sub>2</sub> = (g<sup>y</sup>mod n)</b>
+
+note over Alice 
+calculates shared 
+secret key 
+<b>k<sub>2</sub><sup>x</sup> mod n </b>
+end note
+
+note over Bob 
+calculates shared 
+secret key 
+<b>k<sub>1</sub><sup>y</sup> mod n </b>
+end note
+
+@enduml
