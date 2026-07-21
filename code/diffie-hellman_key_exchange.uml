@@ -8,6 +8,8 @@ sequenceDiagram {
 }
 </style>
 
+title Diffie Hellman Key Exchange
+
 note over Alice 
 generate huge 
 prime numbers 
